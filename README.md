@@ -1,3 +1,3 @@
 # test1
-This is my first Git repository
-author-Vd
+This is My First Git Repository.
+Author-Vaishanvi Dudhate
